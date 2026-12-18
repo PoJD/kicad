@@ -263,8 +263,10 @@ numbers are being computed for.
 answer.** Ignition-off is not a transient to be ridden out; it is an event the
 firmware would want to be told about, so it can write its accumulators before
 the rail goes. That is a hold-up supply plus a sense line, three parts and a
-sense pin, and it is written up in `revision-b.md`. It is not this capacitor
-made bigger.
+sense pin, and it is kept as an idea for a board nobody plans in aqyecu's
+[`docs/proposals.md`](https://github.com/PoJD/aqyecu/blob/main/docs/proposals.md),
+*A new board* (worked out in `git show c54ff99:canfuel/docs/revision-b.md`).
+It is not this capacitor made bigger.
 
 ---
 

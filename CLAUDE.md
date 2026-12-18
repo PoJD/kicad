@@ -417,23 +417,23 @@ loom is a re-crimp onto longer wires, not a new choice. Everything else was
 closed before that: **the escape header came off again** (measured, see below), the
 enclosure was dropped (a printed one made 19–20/11, below), and C6 turned out to be a 105 °C part with life to spare (plan §7).
 
-### Ideas for a board that does not exist — `canfuel/docs/revision-b.md`
+### Revision B is closed — ideas for the board live in aqyecu
 
-**There is no revision B and nothing in that file is scheduled.** It exists so
-that an idea worth keeping does not have to become an edit to a frozen design.
-One entry so far: a **hold-up supply and shutdown
-detection**, which would let the firmware write its trip accumulators at the
-moment the ignition goes off instead of losing up to twenty seconds of them
-every time. Three parts — a Schottky in the 5 V feed, a bulk capacitor behind
-it, and a sense line from the display side to a spare pin — with the currents
-and the capacitance worked out from the datasheets, and a measurement that
-should come before any of it: nobody has looked at how fast the MFD15's 5 V
-actually collapses, and if it decays slowly then most of the hold-up is
-already there.
+**There is no revision B and none is planned** (*the owner's choice*,
+18/12/2026): the board stays as it was made. `canfuel/docs/revision-b.md`
+was closed that day into the one list of proposals the three repositories
+share, aqyecu's
+[`docs/proposals.md`](https://github.com/PoJD/aqyecu/blob/main/docs/proposals.md)
+— its section *A new board* keeps what a new board would carry if one is
+ever made for another reason, the **hold-up supply and shutdown detection**
+among it (a Schottky in the 5 V feed, a bulk capacitor behind it, a sense
+line to a spare pin; a completeness fix, not a fault fix, and how fast the
+MFD15's 5 V falls is measured before any of it). The file as it stood, with
+the arithmetic from the datasheets: `git show
+c54ff99:canfuel/docs/revision-b.md`.
 
-It is a completeness fix rather than a fault fix. The loss it removes is
-invisible on the display, because FuelAvg is a ratio and both halves shrink
-together; `canfuel/src/persist.h` in the sibling repository has that argument.
+**An idea for the board goes into that list, never into a file here**, and
+never becomes an edit to the frozen design.
 
 ### The escape header was removed — do not put it back
 
@@ -732,9 +732,6 @@ Supporting documents in `canfuel/docs/`:
   `tools/render-harness.py`. It also holds the car's 4-pin — each wire and
   where it is tapped in the car, recorded on the vehicle (formerly
   `car-wiring.md`)
-- `revision-b.md` — ideas for a board that does not exist. Nothing in it is
-  scheduled and nothing in it may become an edit to the frozen design; see the
-  section above.
 - `pic18f25k80-datasheet.pdf` — Microchip DS39977C, PIC18F66K80 family
 - `mcp2562-datasheet.pdf` — Microchip DS20005167C, MCP2561/2
 - `micro-fit-43045-datasheet.pdf` — Molex SD-43045-001, J1/J2. Beware: the text
