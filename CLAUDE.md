@@ -496,6 +496,11 @@ adhesive creeps across the board and into the sockets.
 comments, CI step names, commit messages and file names. Conversation with the
 maintainer may be in Czech; nothing written to disk ever is.
 
+**Cylinders are named and listed 1, 2, 3, 4** (*the maintainer*,
+22/12/2026) — in every message to him, every analysis, table and figure
+and in what a tool prints. **The firing order, 1-3-4-2, does not change and
+is written only where it is the subject**, and then it is said.
+
 Note that `canfuel/docs/bom-purchase.pdf` and `canfuel/docs/crystal-datasheet.pdf`
 are supplied PDFs whose contents are not in English and cannot be translated
 in place.
